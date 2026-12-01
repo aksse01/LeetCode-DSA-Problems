@@ -1,5 +1,5 @@
 class Solution {
-    static int V, E;
+    static int V, D;
 
     public int countCompleteComponents(int n, int[][] edges) {
         List<Integer>[] A = new ArrayList[n];
@@ -17,11 +17,11 @@ class Solution {
             boolean state = vis[i];
 
             if (!state) {
-                V = 0; E = 0;
+                V = 0; D = 0;
 
                 dfs(i, A, vis);
 
-                if (E == V * (V - 1)) res++;
+                if (D == V * (V - 1)) res++;
             }
         }
 
@@ -30,7 +30,7 @@ class Solution {
 
     private void dfs(int x, List<Integer>[] A, boolean[] vis) {
         V++;
-        E += A[x].size();
+        D += A[x].size();
         vis[x] = true;
 
         for (int state : A[x])
