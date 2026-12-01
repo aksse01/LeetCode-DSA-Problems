@@ -1,84 +1,39 @@
 class Solution {
     public int[] pathExistenceQueries(int n, int[] nums, int maxDiff, int[][] queries) {
+        int[][] newNums = new int[n][2];
+        for (int i = 0; i < n; i++) newNums[i] = new int[]{nums[i], i};
+        Arrays.sort(newNums, (a, b) -> a[0] - b[0]);
 
-        int[][] sortedNums = new int[n][2];
+        int[] getI = new int[n];
+        for (int i = 0; i < n; i++) getI[newNums[i][1]] = i;
+
+        int[][] st = new int[n][18];
+        int r = 0;
         for (int i = 0; i < n; i++) {
-            sortedNums[i][0] = nums[i];
-            sortedNums[i][1] = i;
+            if (r < i) r = i;
+            while (r + 1 < n &&
+                   newNums[r + 1][0] - newNums[r][0] <= maxDiff &&
+                   newNums[r + 1][0] - newNums[i][0] <= maxDiff)
+                r++;
+            st[i][0] = r;
         }
 
-        Arrays.sort(sortedNums, Comparator.comparingInt(a -> a[0]));
-
-        int[] point = new int[n];
-        for (int i = 0; i < n; i++) {
-            point[sortedNums[i][1]] = i;
-        }
-
-        int[] up = new int[n + 1];
-        int j = 0;
-
-        for (int i = 0; i < n; i++) {
-            while (j + 1 < n && sortedNums[j + 1][0] - sortedNums[i][0] <= maxDiff) {
-                j++;
-            }
-            if (j < i) j = i;
-            up[i] = j;
-        }
-
-        int temp = n;
-        int k = 0;
-        while (temp != 0) {
-            k++;
-            temp /= 2;
-        }
-
-        int[][] dp = new int[n + 1][k + 1];
-
-        for (int i = 0; i < n; i++) {
-            dp[i][0] = up[i];
-        }
-
-        for (int col = 1; col < k; col++) {
-            for (int i = 0; i < n; i++) {
-                dp[i][col] = dp[dp[i][col - 1]][col - 1];
-            }
-        }
+        for (int j = 1; j < 18; j++)
+            for (int i = 0; i < n; i++)
+                st[i][j] = st[st[i][j - 1]][j - 1];
 
         int[] ans = new int[queries.length];
-        int idx = 0;
+        for (int i = 0; i < queries.length; i++) {
+            int a = getI[queries[i][0]], b = getI[queries[i][1]];
+            if (a > b) { int t = a; a = b; b = t; }
+            if (a == b) { ans[i] = 0; continue; }
 
-        for (int[] q : queries) {
-            int u = q[0], v = q[1];
+            int curr = a, steps = 0;
+            for (int j = 17; j >= 0; j--)
+                if (st[curr][j] < b) { curr = st[curr][j]; steps += (1 << j); }
 
-            if (u == v) {
-                ans[idx++] = 0;
-                continue;
-            }
-
-            int st = Math.min(point[u], point[v]);
-            int en = Math.max(point[u], point[v]);
-
-            if (up[st] == st) {
-                ans[idx++] = -1;
-                continue;
-            }
-
-            int node = st;
-            int step = 0;
-
-            for (int i = k - 1; i >= 0; i--) {
-                if (dp[node][i] < en) {
-                    node = dp[node][i];
-                    step += (1 << i);
-                }
-            }
-
-            if (up[node] < en)
-                ans[idx++] = -1;
-            else
-                ans[idx++] = step + 1;
+            ans[i] = (st[curr][0] >= b) ? steps + 1 : -1;
         }
-
         return ans;
     }
 }
