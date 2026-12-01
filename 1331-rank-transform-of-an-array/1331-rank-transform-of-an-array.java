@@ -1,15 +1,15 @@
 class Solution {
     public int[] arrayRankTransform(int[] arr) {
-        int[] temp = arr.clone();
+        int[] sorted = arr.clone();
 
-        Arrays.sort(temp);
+        Arrays.sort(sorted);
 
         HashMap<Integer, Integer> rank = new HashMap<>();
-        int r = 1;
+        int currentRank = 1;
 
-        for (int num : temp) {
+        for (int num : sorted) {
             if (!rank.containsKey(num)) {
-                rank.put(num, r++);
+                rank.put(num, currentRank++);
             }
         }
 
