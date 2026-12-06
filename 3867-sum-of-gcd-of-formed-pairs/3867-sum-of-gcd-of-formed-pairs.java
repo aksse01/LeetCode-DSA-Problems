@@ -1,33 +1,19 @@
 class Solution {
-    public long gcdSum(int[] nums) {
-        int[] prefixGcd = new int[nums.length];
-        int max = -1;
+    private int gcd(int a, int b) { return b == 0 ? a : gcd(b, a % b); }
 
-        for (int i = 0; i < nums.length; i++) {
-            max = Math.max(max, nums[i]);
-            prefixGcd[i] = gcd(max, nums[i]);
+    public long gcdSum(int[] A) {
+        int max = 0;
+        for (int i = 0; i < A.length; i++) {
+            max = Math.max(max, A[i]);
+            A[i] = gcd(A[i], max);
         }
 
-        Arrays.sort(prefixGcd);
+        Arrays.sort(A);
 
-        long sum = 0;
-        int i = 0, j = nums.length - 1;
+        long res = 0;        
+        for (int i = 0, j = A.length - 1; i < j; i++, j--)
+            res += gcd(A[i], A[j]);
 
-        while (i < j) {
-            sum += gcd(prefixGcd[i], prefixGcd[j]);
-            i++;
-            j--;
-        }
-
-        return sum;
-    }
-
-    private int gcd(int a, int b) {
-        while (b != 0) {
-            int temp = b;
-            b = a % b;
-            a = temp;
-        }
-        return a;
+        return res;
     }
 }
