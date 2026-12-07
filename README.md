@@ -2314,11 +2314,13 @@ A collection of LeetCode questions to ace the coding interview!.
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/aksse01/LeetCode-DSA-Problems/tree/master/1201-ugly-number-iii) |
+| [3312-sorted-gcd-pair-queries](https://github.com/aksse01/LeetCode-DSA-Problems/tree/master/3312-sorted-gcd-pair-queries) |
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/aksse01/LeetCode-DSA-Problems/tree/master/3336-find-the-number-of-subsequences-with-equal-gcd) |
 ## Greatest Common Divisor
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/aksse01/LeetCode-DSA-Problems/tree/master/1201-ugly-number-iii) |
+| [3312-sorted-gcd-pair-queries](https://github.com/aksse01/LeetCode-DSA-Problems/tree/master/3312-sorted-gcd-pair-queries) |
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/aksse01/LeetCode-DSA-Problems/tree/master/3336-find-the-number-of-subsequences-with-equal-gcd) |
 ## Inclusion-Exclusion Principle
 |  |
