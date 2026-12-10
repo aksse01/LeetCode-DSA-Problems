@@ -1,28 +1,40 @@
 class Solution {
     public String smallestSubsequence(String s) {
-        int[] last = new int[26];
+        int[] freq = new int[27];
+        boolean[] seen = new boolean[27];
+        Stack<Character> stack = new Stack<>();
 
         for (int i = 0; i < s.length(); i++)
-            last[s.charAt(i) - 'a'] = i;
-
-        boolean[] inStack = new boolean[26];
-        StringBuilder st = new StringBuilder();
+            freq[s.charAt(i) & 31]++;
 
         for (int i = 0; i < s.length(); i++) {
-            char ch = s.charAt(i);
+            char c = s.charAt(i);
+            int x = c & 31;
+            freq[x]--;
 
-            if (inStack[ch - 'a'])
+            if (seen[x])
                 continue;
 
-            while (st.length() > 0 && st.charAt(st.length() - 1) > ch && last[st.charAt(st.length() - 1) - 'a'] > i) {
-                inStack[st.charAt(st.length() - 1) - 'a'] = false;
-                st.deleteCharAt(st.length() - 1);
+            while (!stack.isEmpty()) {
+                if (stack.peek() <= c)
+                    break;
+
+                if (freq[stack.peek() & 31] == 0)
+                    break;
+
+                seen[stack.peek() & 31] = false;
+                stack.pop();
             }
 
-            st.append(ch);
-            inStack[ch - 'a'] = true;
+            stack.push(c);
+            seen[x] = true;
         }
 
-        return st.toString();
+        StringBuilder res = new StringBuilder();
+
+        for (char c : stack)
+            res.append(c);
+
+        return res.toString();
     }
 }
