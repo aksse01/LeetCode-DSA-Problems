@@ -295,6 +295,7 @@ A collection of LeetCode questions to ace the coding interview!.
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/aksse01/LeetCode-DSA-Problems/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/aksse01/LeetCode-DSA-Problems/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/aksse01/LeetCode-DSA-Problems/tree/master/3737-count-subarrays-with-majority-element-i) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/aksse01/LeetCode-DSA-Problems/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3739-count-subarrays-with-majority-element-ii](https://github.com/aksse01/LeetCode-DSA-Problems/tree/master/3739-count-subarrays-with-majority-element-ii) |
 | [3741-minimum-distance-between-three-equal-elements-ii](https://github.com/aksse01/LeetCode-DSA-Problems/tree/master/3741-minimum-distance-between-three-equal-elements-ii) |
 | [3838-weighted-word-mapping](https://github.com/aksse01/LeetCode-DSA-Problems/tree/master/3838-weighted-word-mapping) |
@@ -1048,6 +1049,7 @@ A collection of LeetCode questions to ace the coding interview!.
 | [3665-twisted-mirror-path-count](https://github.com/aksse01/LeetCode-DSA-Problems/tree/master/3665-twisted-mirror-path-count) |
 | [3699-number-of-zigzag-arrays-i](https://github.com/aksse01/LeetCode-DSA-Problems/tree/master/3699-number-of-zigzag-arrays-i) |
 | [3700-number-of-zigzag-arrays-ii](https://github.com/aksse01/LeetCode-DSA-Problems/tree/master/3700-number-of-zigzag-arrays-ii) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/aksse01/LeetCode-DSA-Problems/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3751-total-waviness-of-numbers-in-range-i](https://github.com/aksse01/LeetCode-DSA-Problems/tree/master/3751-total-waviness-of-numbers-in-range-i) |
 | [3753-total-waviness-of-numbers-in-range-ii](https://github.com/aksse01/LeetCode-DSA-Problems/tree/master/3753-total-waviness-of-numbers-in-range-ii) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/aksse01/LeetCode-DSA-Problems/tree/master/3946-maximum-number-of-items-from-sale-i) |
