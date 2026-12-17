@@ -1,76 +1,73 @@
 class Solution {
-
-    private long comb(long n, long m, long k) {
-        long res = 1;
-        m = Math.min(m, n - m);
-
-        for (long i = 1; i <= m; i++) {
-            res = (res * (n - i + 1)) / i;
-            if (res > k) {
-                return k + 1;
-            }
+    public String smallestPalindrome(String s, int k) {
+        int[] freq = new int[26];
+        for (char c : s.toCharArray()) {
+            freq[c - 'a']++;
         }
-        return res;
-    }
-
-    private long permutations(int rem, int[] bucket, long k) {
-        long ways = 1;
-        for (int i = 0; i < 26; i++) {
-            if (bucket[i] == 0) {
-                continue;
+        
+        int[] half = new int[26];
+        StringBuilder mid = new StringBuilder();
+        int m = 0;
+        
+        for (int i = 0; i < 26; ++i) {
+            if (freq[i] % 2 != 0) {
+                mid.append((char) (i + 'a'));
             }
-
-            ways *= comb(rem, bucket[i], k);
-            if (ways > k) {
-                break;
-            }
-            rem -= bucket[i];
+            half[i] = freq[i] / 2;
+            m += half[i];
         }
-        return ways;
-    }
-
-    public String smallestPalindrome(String s, long k) {
-        int partition = s.length() / 2;
-        int[] bucket = new int[26];
-
-        for (int i = 0; i < partition; i++) {
-            bucket[s.charAt(i) - 97] += 1;
-        }
-
-        StringBuilder left = new StringBuilder();
-        long startIndex = 1;
-
-        for (int pos = 0; pos < partition; pos++) {
-            for (int i = 0; i < 26; i++) {
-                if (bucket[i] == 0) {
-                    continue;
-                }
-
-                bucket[i] -= 1;
-
-                long ways = permutations(partition - pos - 1, bucket, k);
-                if (startIndex + ways > k) {
-                    left.append((char) (i + 97));
-                    break;
-                }
-
-                bucket[i] += 1;
-                startIndex += ways;
-            }
-        }
-
-        if (left.length() < partition) {
+        
+        if (getWays(half, k) < k) {
             return "";
         }
-
-        if (s.length() % 2 != 0) {
-            left.append(s.charAt(partition));
+        
+        StringBuilder firstHalf = new StringBuilder();
+        for (int i = 0; i < m; ++i) {
+            for (int c = 0; c < 26; ++c) {
+                if (half[c] > 0) {
+                    half[c]--;
+                    long ways = getWays(half, k);
+                    
+                    if (ways >= k) {
+                        firstHalf.append((char) (c + 'a'));
+                        break;
+                    } else {
+                        k -= ways;
+                        half[c]++;
+                    }
+                }
+            }
         }
-
-        for (int i = partition - 1; i >= 0; i--) {
-            left.append(left.charAt(i));
+        
+        StringBuilder res = new StringBuilder(firstHalf);
+        res.append(mid);
+        res.append(firstHalf.reverse());
+        return res.toString();
+    }
+    
+    private long getWays(int[] f, long targetK) {
+        long ways = 1;
+        int currLen = 0;
+        for (int count : f) {
+            if (count > 0) {
+                currLen += count;
+                long n = currLen;
+                long r = count;
+                
+                if (r > n - r) r = n - r;
+                long curNCr = 1;
+                
+                for (int i = 1; i <= r; ++i) {
+                    curNCr = curNCr * (n - i + 1) / i;
+                    if (curNCr > targetK) {
+                        curNCr = targetK + 1;
+                        break;
+                    }
+                }
+                ways *= curNCr;
+                if (ways > targetK) return targetK + 1;
+            }
         }
-
-        return left.toString();
+        return ways;
     }
 }
