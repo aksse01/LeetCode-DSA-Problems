@@ -1,14 +1,22 @@
 class Solution {
     public int minimumPushes(String word) {
-        int[] freq = new int[26];
-        for (char c : word.toCharArray()) 
-            freq[c - 'a']++;
+        int[] letterFrequency = new int[26];
+        for (char c : word.toCharArray()) {
+            letterFrequency[c - 'a']++;
+        }
         
-        Arrays.sort(freq);
-        int ans = 0;
-        for (int i = 25; i >= 0 && freq[i] > 0; i--) 
-            ans += freq[i] * ((25 - i) / 8 + 1);
+        Integer[] sortedFreq = new Integer[26];
+        for (int i = 0; i < 26; i++) {
+            sortedFreq[i] = letterFrequency[i];
+        }
+        Arrays.sort(sortedFreq, Collections.reverseOrder());
         
-        return ans;
+        int totalPresses = 0;
+        for (int i = 0; i < 26; i++) {
+            if (sortedFreq[i] == 0) break;
+            totalPresses += (i / 8 + 1) * sortedFreq[i];
+        }
+        
+        return totalPresses;
     }
 }
