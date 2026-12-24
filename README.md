@@ -206,6 +206,7 @@ A collection of LeetCode questions to ace the coding interview!.
 | [1357-apply-discount-every-n-orders](https://github.com/aksse01/LeetCode-DSA-Problems/tree/master/1357-apply-discount-every-n-orders) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/aksse01/LeetCode-DSA-Problems/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1386-cinema-seat-allocation](https://github.com/aksse01/LeetCode-DSA-Problems/tree/master/1386-cinema-seat-allocation) |
+| [1406-stone-game-iii](https://github.com/aksse01/LeetCode-DSA-Problems/tree/master/1406-stone-game-iii) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/aksse01/LeetCode-DSA-Problems/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/aksse01/LeetCode-DSA-Problems/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/aksse01/LeetCode-DSA-Problems/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -564,6 +565,7 @@ A collection of LeetCode questions to ace the coding interview!.
 | [1344-angle-between-hands-of-a-clock](https://github.com/aksse01/LeetCode-DSA-Problems/tree/master/1344-angle-between-hands-of-a-clock) |
 | [1352-product-of-the-last-k-numbers](https://github.com/aksse01/LeetCode-DSA-Problems/tree/master/1352-product-of-the-last-k-numbers) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/aksse01/LeetCode-DSA-Problems/tree/master/1401-circle-and-rectangle-overlapping) |
+| [1406-stone-game-iii](https://github.com/aksse01/LeetCode-DSA-Problems/tree/master/1406-stone-game-iii) |
 | [1510-stone-game-iv](https://github.com/aksse01/LeetCode-DSA-Problems/tree/master/1510-stone-game-iv) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/aksse01/LeetCode-DSA-Problems/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1563-stone-game-v](https://github.com/aksse01/LeetCode-DSA-Problems/tree/master/1563-stone-game-v) |
@@ -1041,6 +1043,7 @@ A collection of LeetCode questions to ace the coding interview!.
 | [0940-distinct-subsequences-ii](https://github.com/aksse01/LeetCode-DSA-Problems/tree/master/0940-distinct-subsequences-ii) |
 | [1301-number-of-paths-with-max-score](https://github.com/aksse01/LeetCode-DSA-Problems/tree/master/1301-number-of-paths-with-max-score) |
 | [1340-jump-game-v](https://github.com/aksse01/LeetCode-DSA-Problems/tree/master/1340-jump-game-v) |
+| [1406-stone-game-iii](https://github.com/aksse01/LeetCode-DSA-Problems/tree/master/1406-stone-game-iii) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/aksse01/LeetCode-DSA-Problems/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1510-stone-game-iv](https://github.com/aksse01/LeetCode-DSA-Problems/tree/master/1510-stone-game-iv) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/aksse01/LeetCode-DSA-Problems/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -2075,6 +2078,7 @@ A collection of LeetCode questions to ace the coding interview!.
 | [0375-guess-number-higher-or-lower-ii](https://github.com/aksse01/LeetCode-DSA-Problems/tree/master/0375-guess-number-higher-or-lower-ii) |
 | [0486-predict-the-winner](https://github.com/aksse01/LeetCode-DSA-Problems/tree/master/0486-predict-the-winner) |
 | [0877-stone-game](https://github.com/aksse01/LeetCode-DSA-Problems/tree/master/0877-stone-game) |
+| [1406-stone-game-iii](https://github.com/aksse01/LeetCode-DSA-Problems/tree/master/1406-stone-game-iii) |
 | [1510-stone-game-iv](https://github.com/aksse01/LeetCode-DSA-Problems/tree/master/1510-stone-game-iv) |
 | [1872-stone-game-viii](https://github.com/aksse01/LeetCode-DSA-Problems/tree/master/1872-stone-game-viii) |
 | [2029-stone-game-ix](https://github.com/aksse01/LeetCode-DSA-Problems/tree/master/2029-stone-game-ix) |
@@ -2086,6 +2090,7 @@ A collection of LeetCode questions to ace the coding interview!.
 | [0464-can-i-win](https://github.com/aksse01/LeetCode-DSA-Problems/tree/master/0464-can-i-win) |
 | [0486-predict-the-winner](https://github.com/aksse01/LeetCode-DSA-Problems/tree/master/0486-predict-the-winner) |
 | [0877-stone-game](https://github.com/aksse01/LeetCode-DSA-Problems/tree/master/0877-stone-game) |
+| [1406-stone-game-iii](https://github.com/aksse01/LeetCode-DSA-Problems/tree/master/1406-stone-game-iii) |
 | [1510-stone-game-iv](https://github.com/aksse01/LeetCode-DSA-Problems/tree/master/1510-stone-game-iv) |
 | [1563-stone-game-v](https://github.com/aksse01/LeetCode-DSA-Problems/tree/master/1563-stone-game-v) |
 | [1872-stone-game-viii](https://github.com/aksse01/LeetCode-DSA-Problems/tree/master/1872-stone-game-viii) |
@@ -2106,6 +2111,7 @@ A collection of LeetCode questions to ace the coding interview!.
 | ------- |
 | [0486-predict-the-winner](https://github.com/aksse01/LeetCode-DSA-Problems/tree/master/0486-predict-the-winner) |
 | [0877-stone-game](https://github.com/aksse01/LeetCode-DSA-Problems/tree/master/0877-stone-game) |
+| [1406-stone-game-iii](https://github.com/aksse01/LeetCode-DSA-Problems/tree/master/1406-stone-game-iii) |
 | [1510-stone-game-iv](https://github.com/aksse01/LeetCode-DSA-Problems/tree/master/1510-stone-game-iv) |
 | [1872-stone-game-viii](https://github.com/aksse01/LeetCode-DSA-Problems/tree/master/1872-stone-game-viii) |
 | [2029-stone-game-ix](https://github.com/aksse01/LeetCode-DSA-Problems/tree/master/2029-stone-game-ix) |
